@@ -1,0 +1,65 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32319.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "GeoLeads.API", "GeoLeads.API\GeoLeads.API.csproj", "{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeoLeads.Data", "GeoLeads.Data\GeoLeads.Data.csproj", "{72F30348-E40D-43AE-889B-112FEBE63EC6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeoLeads.Tests", "GeoLeads.Tests\GeoLeads.Tests.csproj", "{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Debug|x64.Build.0 = Debug|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Debug|x86.Build.0 = Debug|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Release|x64.ActiveCfg = Release|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Release|x64.Build.0 = Release|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Release|x86.ActiveCfg = Release|Any CPU
+		{FA8D21A0-4CCC-4B54-BD96-A5C6BF47419F}.Release|x86.Build.0 = Release|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Debug|x64.Build.0 = Debug|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Debug|x86.Build.0 = Debug|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Release|x64.ActiveCfg = Release|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Release|x64.Build.0 = Release|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Release|x86.ActiveCfg = Release|Any CPU
+		{72F30348-E40D-43AE-889B-112FEBE63EC6}.Release|x86.Build.0 = Release|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Debug|x64.Build.0 = Debug|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Debug|x86.Build.0 = Debug|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Release|x64.ActiveCfg = Release|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Release|x64.Build.0 = Release|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Release|x86.ActiveCfg = Release|Any CPU
+		{FF2DBC63-74AB-4BFB-AA66-A098CDC94CED}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {87BF0C25-A36D-4D73-B81E-C145EF80EB9D}
+	EndGlobalSection
+EndGlobal
